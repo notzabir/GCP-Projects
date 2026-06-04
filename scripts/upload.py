@@ -4,7 +4,7 @@ import os
 from google.cloud import storage
 from google.oauth2 import service_account
 
-BUCKET_NAME = "accounting-reports-ahnaf"
+BUCKET_NAME = ""
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 folder = os.path.join(BASE_DIR, "reports")
