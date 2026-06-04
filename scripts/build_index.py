@@ -12,10 +12,10 @@ from google.cloud import storage
 # CONFIG
 # =====================
 
-PROJECT_ID = "accounting-research-ai"
-LOCATION = "us-central1"
-BUCKET_NAME = "accounting-reports-ahnaf"  # Change to your bucket name
-PREFIX = "annual_reports/"
+PROJECT_ID = ""
+LOCATION = ""
+BUCKET_NAME = ""  # Change to your bucket name
+PREFIX = ""
 
 # =====================
 # INIT
