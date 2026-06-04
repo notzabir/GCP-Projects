@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated data and indexes
+chunks.npy
+index.faiss
+faiss_index.bin
+
+# Generated reports
+reports/
+
+# Google Cloud keys / secrets
+gcp-keys/*
+!gcp-keys/.gitkeep
+
+# Local tooling
+.DS_Store
+Thumbs.db

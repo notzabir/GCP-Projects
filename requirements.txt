@@ -1,0 +1,8 @@
+numpy
+faiss-cpu
+pypdf
+google-genai
+google-cloud-storage
+google-cloud-aiplatform
+anthropic[vertex]>=0.105.2
+httpx>=0.28.1,<1
