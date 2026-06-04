@@ -12,8 +12,8 @@ from google import genai
 # CONFIG
 # =====================
 
-PROJECT_ID = os.getenv("GCP_PROJECT_ID", "accounting-research-ai")
-LOCATION = os.getenv("GCP_LOCATION", "us-central1")
+PROJECT_ID = os.getenv("GCP_PROJECT_ID", "")
+LOCATION = os.getenv("GCP_LOCATION", "")
 
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "text-embedding-004")
 
